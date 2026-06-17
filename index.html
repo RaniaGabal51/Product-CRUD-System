@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section class="crud-system py-5">
+      <div class="container">
+        <div class="title text-center mb-5">
+          <h1>Product CRUD System</h1>
+        </div>
+        <div class="product-form p-4">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <input
+                oninput="validationInput(this)"
+                type="text"
+                class="form-control"
+                id="productName"
+                placeholder="Product Name"
+              />
+
+              <p class="text-danger mt-2 d-none" id="productNameAlert">
+                Product name must start with capital letter and be 3-20 chars
+              </p>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                oninput="validationInput(this)"
+                type="number"
+                class="form-control"
+                id="productPrice"
+                placeholder="Product Price"
+              />
+
+              <p class="text-danger mt-2 d-none" id="productPriceAlert">
+                Price must be between 100 and 99999
+              </p>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                oninput="validationInput(this)"
+                type="text"
+                class="form-control"
+                id="productCategory"
+                placeholder="Category"
+              />
+
+              <p class="text-danger mt-2 d-none" id="productCategoryAlert">
+                Category must be Mobile, TV, Screen, Laptop or Watch
+              </p>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                onchange="validationInput(this)"
+                type="file"
+                class="form-control"
+                id="productImage"
+                placeholder="Add image"
+              />
+
+              <p class="text-danger mt-2 d-none" id="productImageAlert">
+                Image must be jpg, jpeg, png or webp
+              </p>
+            </div>
+
+            <div class="col-12">
+              <textarea
+                oninput="validationInput(this)"
+                class="form-control"
+                id="productDescription"
+                rows="4"
+                placeholder="Product Description"
+              ></textarea>
+
+              <p class="text-danger mt-2 d-none" id="productDescriptionAlert">
+                Description must be between 10 and 200 characters
+              </p>
+            </div>
+          </div>
+
+          <div class="buttons mt-4 d-flex gap-3">
+            <button
+              onclick="addProducts()"
+              id="addBtn"
+              class="btn add-btn w-100"
+            >
+              Add Product
+            </button>
+
+            <button
+              onclick="updateProducts()"
+              id="updateBtn"
+              class="btn update-btn w-100 d-none"
+            >
+              Update Product
+            </button>
+          </div>
+        </div>
+
+        <div class="search-box my-5">
+          <input
+            oninput="searchProducts()"
+            type="search"
+            class="form-control"
+            id="search"
+            placeholder="Search Product..."
+          />
+        </div>
+
+        <div id="rowData" class="row g-4"></div>
+      </div>
+    </section>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,125 @@
+body {
+  font-family: "Oswald", sans-serif;
+  background-color: #f5f7fb;
+  color: #222;
+}
+
+.crud-system .title h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+.crud-system .title p {
+  color: #666;
+  margin-top: 10px;
+}
+
+.product-form {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.form-control {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #1d4ed8;
+}
+
+textarea {
+  resize: none;
+}
+
+.add-btn,
+.update-btn {
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #1e40af;
+  color: white;
+}
+
+.update-btn {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.update-btn:hover {
+  background-color: #d97706;
+  color: white;
+}
+
+.search-box input {
+  padding: 14px;
+  border-radius: 14px;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-card .card-body {
+  padding: 20px;
+}
+
+.product-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.product-card .price {
+  color: #1d4ed8;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card-buttons button {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #dc2626;
+}
+
+.edit-btn {
+  background-color: #0ea5e9;
+}
